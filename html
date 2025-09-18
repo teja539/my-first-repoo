@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MoodTunes 🎵</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>MoodTunes 🎵</h1>
+    <p>Select your mood and let us set the vibe.</p>
+
+    <select id="mood-select">
+      <option value="">--Choose your mood--</option>
+      <option value="happy">Happy</option>
+      <option value="sad">Sad</option>
+      <option value="anxious">Anxious</option>
+      <option value="angry">Angry</option>
+      <option value="chill">Chill</option>
+    </select>
+
+    <div id="mood-output">
+      <blockquote id="quote"></blockquote>
+      <iframe
+        id="playlist"
+        src=""
+        frameborder="0"
+        allowtransparency="true"
+        allow="encrypted-media"
+      ></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
